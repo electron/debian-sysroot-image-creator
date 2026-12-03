@@ -29,15 +29,7 @@ jobs:
       - name: Install Packages
         run: |
           sudo apt update
-          sudo apt install -y \
-            binutils-aarch64-linux-gnu \
-            binutils-arm-linux-gnueabi \
-            binutils-arm-linux-gnueabihf \
-            binutils-mips64el-linux-gnuabi64 \
-            binutils-mipsel-linux-gnu \
-            binutils-powerpc64le-linux-gnu \
-            binutils-riscv64-linux-gnu \
-            binutils-s390x-linux-gnu
+          sudo apt install -y binutils-multiarch
       - name: Install dependencies
         run: python3 -m pip install --upgrade requests
       - name: Build Sysroot
